@@ -269,12 +269,15 @@
         "Ant colonies can have specialized workers performing different tasks.": "2026-12-10T19:13:17.208512",
         "A camel's hump stores fat rather than liquid water.": "2026-12-12T19:16:07.873566",
         "Some flowers generate heat to attract pollinators.": "2026-12-12T19:16:08.439376",
-        "Some fish use bioluminescent organs to attract prey.": "2026-12-12T19:16:09.099179"
+        "Some fish use bioluminescent organs to attract prey.": "2026-12-12T19:16:09.099179",
+        "The human kidneys filter waste from the bloodstream.": "2026-12-14T20:23:36.475746",
+        "Some sharks can detect electrical signals produced by other animals.": "2026-12-14T20:23:46.743512",
+        "A giraffe's spots have patterns unique to each individual.": "2026-12-14T20:23:56.721430"
     },
-    "last_voice": "female",
+    "last_voice": "male",
     "used_metadata": {
         "titles": {
-            "Did you know this amazing fact? \ud83e\udd2f": "2026-12-12T19:17:19.337411",
+            "Did you know this amazing fact? \ud83e\udd2f": "2026-12-14T20:24:41.525840",
             "Mind blowing facts you never knew! \ud83c\udf0d": "2026-11-19T12:30:49.416172",
             "This will change how you see the world! \ud83d\udc40": "2026-11-21T12:05:47.543731"
         },
@@ -283,21 +286,21 @@
             "#facts #facebookreels #dailyfacts #knowledge #viral": "2026-12-01T22:13:45.167464",
             "#factz #dailyknowledge #fbshorts #trendingnow #didyouknowfacts": "2026-11-19T12:30:49.416308",
             "#mindblowingfacts #fbreels #factoftheday #didyouknow #interesting": "2026-11-21T12:05:47.543852",
-            "#facts #facebook": "2026-12-12T19:17:19.337516"
+            "#facts #facebook": "2026-12-14T20:24:41.525943"
         },
         "instagram": {
             "#reelsinstagram #dailyknowledge #funfacts #factz #explore": "2026-11-19T12:30:49.416346",
             "#factoftheday #instagramreels #viralvideos #educational #fact": "2026-12-01T22:13:45.167507",
             "#instareels #factsdaily #explorepage #trending #mindblown": "2026-11-21T12:05:47.543891",
             "#instafacts #reelsviral #didyouknow #knowledgeispower #amazing": "2026-11-22T12:17:06.521481",
-            "#instafacts #reels": "2026-12-12T19:17:19.337540"
+            "#instafacts #reels": "2026-12-14T20:24:41.525980"
         },
         "youtube": {
             "#viral #trending #youtube #factsdaily #mindblowing": "2026-11-22T12:17:06.521529",
             "#shorts #youtubeshorts #factshorts #viralshorts #education": "2026-11-21T12:05:47.543924",
             "#shortsvideo #factsvideo #dailyfacts #didyouknow #shortsindia": "2026-11-19T12:30:49.416373",
             "#ytshorts #facts #amazingfacts #shortsfeed #knowledge": "2026-12-01T22:13:45.167540",
-            "#shorts #youtubeshorts": "2026-12-12T19:17:19.337559"
+            "#shorts #youtubeshorts": "2026-12-14T20:24:41.526011"
         }
     }
 }
